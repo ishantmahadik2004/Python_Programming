@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# VS Code Copilot modernization runtime logs
+.github/modernize/
+
